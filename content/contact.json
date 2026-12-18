@@ -45,7 +45,34 @@
           "title": "LinkedIn's own support",
           "body": "Problems with logging in, a restricted account or a removed post go to LinkedIn's help center, not here."
         }
-      ]
+      ],
+      "table": {
+        "caption": "Where each request belongs",
+        "columns": [
+          "Request",
+          "Send it to"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "A password or a sign-in problem",
+              "Nobody here. Never send a password; this site never connects to your account"
+            ]
+          },
+          {
+            "cells": [
+              "A job, an interview or a referral",
+              "The employer. This site does not recruit"
+            ]
+          },
+          {
+            "cells": [
+              "A restricted account or a removed post",
+              "LinkedIn's help center"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "what-to-expect",

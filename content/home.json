@@ -39,9 +39,36 @@
         },
         {
           "title": "Make the first edits and score again",
-          "body": "Each section gets one first edit, built only from keywords your profile already matches, with a Copy button beside it. Paste it into LinkedIn, then score the same profile against the same job to see the number move."
+          "body": "Each section gets one first edit with a Copy button beside it. Paste it into LinkedIn, then score the same profile against the same job to see the number move."
         }
-      ]
+      ],
+      "table": {
+        "caption": "What one check returns",
+        "columns": [
+          "What comes back",
+          "What it tells you"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "A score out of 100 with a band beside it",
+              "How much of this job's wording your profile already covers"
+            ]
+          },
+          {
+            "cells": [
+              "The missing keywords, each with a count",
+              "Which kind of gap you are looking at: job title, skill or qualification"
+            ]
+          },
+          {
+            "cells": [
+              "Each profile section marked strong, close or thin",
+              "Where your profile is weakest for this job"
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "scoring",
@@ -87,7 +114,12 @@
           "title": "A vague current job title",
           "body": "Consultant leaves your field unclear to anyone filtering by job title. Describe the role you actually hold, with its function, and do not invent one."
         }
-      ]
+      ],
+      "image": {
+        "src": "/images/marked-resume.png",
+        "alt": "A hand marking printed text with a highlighter",
+        "caption": "Reading a posting against your profile works like this: scan the words, mark the ones that matter, then edit the marked line."
+      }
     },
     {
       "id": "where-keywords-go",
@@ -204,7 +236,7 @@
     {
       "id": "paid-rewrite",
       "title": "What the paid rewrite adds",
-      "body": "The first edits are built from words already in your profile. A paid rewrite sends your profile and the job description to our server, where a stronger cloud model writes a full headline and summary for that job, ready to paste.",
+      "body": "A paid rewrite sends your profile and the job description to our server, where a stronger cloud model writes a full headline and summary for that job, ready to paste.",
       "items": [
         {
           "title": "It is never free",

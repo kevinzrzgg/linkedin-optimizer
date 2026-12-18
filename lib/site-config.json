@@ -920,13 +920,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in"
-    ]
-  },
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -1267,5 +1260,12 @@
       ]
     }
   ],
-  "footerNote": "Linkedin Optimizer is an independent site run by one person and is not affiliated with LinkedIn. The score is a keyword match for one job, not a grade of your career or a promise of interviews."
+  "footerNote": "Linkedin Optimizer is an independent site run by one person and is not affiliated with LinkedIn. The score is a keyword match for one job, not a grade of your career or a promise of interviews.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in"
+    ]
+  }
 }

@@ -25,12 +25,16 @@
       "id": "account-and-payments",
       "title": "Your account and payments",
       "body": "Signing in stores your email address, your plan, the date it renews and how many rewrites you have used. Card details go directly to the payment processor, Stripe, and never touch this site.",
-      "items": [
-        {
-          "title": "Keeping you signed in",
-          "body": "A small cookie on your browser remembers the signed-in session. Clearing your browser's cookies signs you out."
-        }
-      ]
+      "table": {
+        "caption": "What is stored, and where",
+        "columns": ["What", "Where it lives"],
+        "rows": [
+          { "cells": ["Your email, plan, renewal date and rewrite count", "This site's account record, created when you sign in"] },
+          { "cells": ["The signed-in session", "A small cookie in your browser; clearing your cookies signs you out"] },
+          { "cells": ["Your card details", "Stripe's checkout. They never touch this site's servers"] },
+          { "cells": ["Your profile text and job description", "Nowhere, unless you buy a rewrite; see the free score and cloud rewrites above"] }
+        ]
+      }
     },
     {
       "id": "contact-messages",
@@ -40,7 +44,7 @@
     {
       "id": "your-rights",
       "title": "Deleting your data",
-      "body": "Ask through the [contact form](/contact/) with your account email. Your account, saved messages and rewrite history are then removed, and a paid plan stops renewing once cancelled from [your account](/account/)."
+      "body": "Ask through the [contact form](/contact/) with your account email. Your account, saved messages and rewrite history are then removed, and a paid plan stops renewing once you cancel it (how to cancel is on the [plans and prices page](/pricing/))."
     },
     {
       "id": "your-files",

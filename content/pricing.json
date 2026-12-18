@@ -108,7 +108,12 @@
     {
       "id": "faq",
       "title": "Billing questions",
-      "body": "Card payments are handled by Stripe. Cancelling and refunds are explained below and on the [refund and cancellation page](/refund/)."
+      "body": "Card payments are handled by Stripe. Cancelling and refunds are explained below and on the [refund and cancellation page](/refund/).",
+      "image": {
+        "src": "/images/entities/renews.svg",
+        "alt": "A plan on a renewal cycle, beside a pack that never renews",
+        "caption": "Monthly and yearly Pro renew on the same date each period until you cancel; a pack of 10 rewrites never renews."
+      }
     }
   ],
   "faq": [
