@@ -1,39 +1,25 @@
 {
-  "title": "Refund and Cancellation | Linkedin Optimizer",
-  "description": "How to cancel a Linkedin Optimizer plan, what happens to your rewrites after cancelling, and how to ask for a refund.",
-  "h1": "Refund and Cancellation",
-  "heroText": "You can cancel a plan at any time from your account, and a rewrite pack needs no cancellation at all.",
+  "title": "Refund Policy — Linkedin Optimizer",
+  "description": "Refund Policy for Linkedin Optimizer: data practices, commitments, and how to reach the operator.",
+  "h1": "Refund Policy",
+  "heroText": "This page states the refund policy for Linkedin Optimizer. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "cancelling",
-      "title": "Cancelling a plan",
-      "body": "Open [your account](/account/) and press cancel next to your plan. Cancelling stops the next charge; it does not end the plan early.",
-      "items": [
-        {
-          "title": "What you keep",
-          "body": "Unused rewrites stay usable until the end of the period you already paid for. After that date the account returns to the free tool."
-        }
-      ]
+      "id": "refund",
+      "title": "Refund",
+      "body": "Payments are taken by a hosted payment provider; this site never sees or stores your card details. Prices and any tax that applies are shown at checkout. A subscription is billed in advance for the period you choose and renews until you cancel. You can cancel at any time from your account: no further charge is made, and what you paid for stays available until the end of the period already paid. Refunds: within 14 days of a charge, if you have not used the paid allowance that charge covers, ask through the site's contact options for a full refund. A period or allowance already used is not refunded, except where the law requires it. If a fault of ours keeps a paid feature from working, ask for a refund in proportion. Nothing here limits the rights you have under the consumer law of where you live."
     },
     {
-      "id": "packs",
-      "title": "One-time packs",
-      "body": "A pack is charged once and never renews, so there is nothing to cancel. Its rewrites stay in your account until you use them."
-    },
-    {
-      "id": "refunds",
-      "title": "Asking for a refund",
-      "body": "Each request is looked at individually. Write through the [contact form](/contact/) with the email you paid with, the plan or pack and the date of the charge, and say how many rewrites you have used. A cancelled plan's request is judged on the rewrites already used."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": "Refund and Cancellation",
-    "publisher": {
-      "@type": "Organization",
-      "name": "Linkedin Optimizer"
-    }
+    "name": "Refund Policy",
+    "dateModified": "2026-12-18"
   }
 }

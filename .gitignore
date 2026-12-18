@@ -1,0 +1,7 @@
+.cache/
+.shipsite/
+shots/
+*.tsbuildinfo
+next-env.d.ts
+public/__shipsite/
+public/images/derived/

@@ -41,6 +41,11 @@
       "id": "your-rights",
       "title": "Deleting your data",
       "body": "Ask through the [contact form](/contact/) with your account email. Your account, saved messages and rewrite history are then removed, and a paid plan stops renewing once cancelled from [your account](/account/)."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as the score band and whether the run finished), never the profile or job description text. A rewrite you buy is sent to the site's server to be generated and is deleted from the server after the result is returned."
     }
   ],
   "schema": {
