@@ -14,23 +14,23 @@
     {
       "id": "plans",
       "title": "Choose your plan",
-      "body": "Three columns, side by side: the free tool, a monthly subscription and a one-time pack. The billing selector in the subscription column switches between monthly and yearly.",
+      "body": "The free scorer stays free and needs no plan. Pro adds 40 cloud rewrites a month: $1 for your first month, then $12 a month, or $10 a month when you bill yearly. The rewrite pack is a one-time $9 for 10 rewrites, with no subscription.",
       "items": [
         {
           "title": "Free",
-          "body": "$0. Your profile score out of 100, the job keywords missing from your headline, summary, experience and skills, and one first edit per section. Runs in your browser with no sign-in."
+          "body": "$0, for everyone. Your profile score out of 100, the job keywords missing from your headline, summary, experience and skills, and one first edit for each section. Runs in your browser with no sign-in."
         },
         {
           "title": "Pro",
-          "body": "$1 for your first month, then $12 a month; $12 struck through beside the $1. For new customers only. 40 cloud rewrites a month, written by a stronger cloud model to fit the job description. Headline figure: $1. Row: 40 rewrites · $12 · $0.30/rewrite."
+          "body": "$1 for your first month, then $12 a month. Edits written for you by a stronger cloud model, 40 rewrites a month, fitted to the job description. New customers only get the first-month price. Or $10 a month when you bill yearly ($120 a year). Cancel anytime."
         },
         {
           "title": "Pro (yearly)",
-          "body": "$10 a month, save 17%, billed $120 yearly. 40 cloud rewrites a month, same as monthly Pro. Headline figure: $10. Row: 40 rewrites · $0.25/rewrite."
+          "body": "$10 a month, billed $120 a year. The same 40 cloud rewrites a month as monthly Pro. You save $24 a year against paying monthly."
         },
         {
           "title": "10 Rewrites",
-          "body": "$9 once, 10 cloud rewrites that never expire. No subscription and no renewal. Row: 10 rewrites · $9 · $0.90/rewrite."
+          "body": "$9 once. 10 cloud rewrites that never expire. No subscription and no renewal, so there is nothing to cancel."
         }
       ]
     },
@@ -122,7 +122,7 @@
     },
     {
       "question": "How do I cancel?",
-      "answer": "Open [your account](/account/) and press the cancel button next to your plan. No email is needed. The plan does not renew after the date you have already paid for."
+      "answer": "Plans are not on sale yet, so nothing can renew. Once they are, you cancel from the billing link in your receipt or by writing through the [contact form](/contact/); the plan then stops at the end of the period you paid for."
     },
     {
       "question": "Can I get a refund?",
@@ -189,7 +189,7 @@
             "name": "How do I cancel?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Open your account and press the cancel button next to your plan. No email is needed. The plan does not renew after the date you have already paid for."
+              "text": "Plans are not on sale yet, so nothing can renew. Once they are, you cancel from the billing link in your receipt or by writing through the contact form; the plan then stops at the end of the period you paid for."
             }
           },
           {

@@ -8,49 +8,49 @@
     {
       "id": "what-to-write",
       "title": "What to include",
-      "body": "A message with the right details can be answered in one reply. Pick the kind closest to yours.",
+      "body": "The form is the quickest way to reach the people who run this site, and it stores your message for a reply to the email you give.",
       "items": [
         {
           "title": "A score that looks wrong",
-          "body": "Paste the headline, About section (your LinkedIn summary), experience and skills you used, plus the job description, the score you got, and what you expected. Say which missing keyword surprised you."
+          "body": "Paste the profile text and the job description you used, the score you got and the score you expected. Both texts are needed to reproduce the result."
         },
         {
-          "title": "A missing feature",
-          "body": "Describe the result you wanted, such as a rewrite of a section the [tool](/) does not cover, and the job you were trying to get done."
+          "title": "A keyword that should have been found",
+          "body": "Name the word and say whether it is a job title, a skill or a qualification, and where it appears in your profile."
         },
         {
-          "title": "A plan or billing question",
-          "body": "Add the email address you paid with, your plan and the date of the charge. For cancellations, [your account](/account/) has its own button."
+          "title": "A plan or a rewrite pack",
+          "body": "Say which plan you have in mind and how many jobs you are applying to, so the answer can point to the right one on the pricing page."
         },
         {
-          "title": "A privacy or deletion request",
-          "body": "Add the email address of your account and whether you want your saved messages, your rewrite history or the whole account removed."
+          "title": "Anything else",
+          "body": "Write plainly. A short message with the details in it is answered before a long one without them."
         }
       ]
     },
     {
       "id": "what-not-to-write",
       "title": "What this site cannot help with",
-      "body": "Linkedin Optimizer is run by one person and scores pasted text only.",
+      "body": "Some requests need someone else. These are sent elsewhere, not ignored.",
       "items": [
         {
-          "title": "Access to your LinkedIn account",
-          "body": "A locked profile or a hacked login goes to LinkedIn's own support. Nothing here can change your profile for you."
+          "title": "Your LinkedIn password or sign-in",
+          "body": "This site never connects to your account and nobody who runs it will ask for a password. Do not send one."
         },
         {
-          "title": "Writing your whole profile",
-          "body": "The tool gives one first edit per section. For a full hand-written profile, use the [rewrite plans](/pricing/) or a professional writer."
+          "title": "A job, an interview or a referral",
+          "body": "The tool shows a word gap in a profile. It does not recruit, and nobody here can pass your name to an employer."
         },
         {
-          "title": "Job applications",
-          "body": "Questions about a specific opening, an employer or a referral go to that employer."
+          "title": "LinkedIn's own support",
+          "body": "Problems with logging in, a restricted account or a removed post go to LinkedIn's help center, not here."
         }
       ]
     },
     {
       "id": "what-to-expect",
       "title": "Who reads it",
-      "body": "The owner of the site reads every message and replies to the address you give. The site is independent and has no support team, so a reply can take a few days. How your message is stored is in the [privacy policy](/privacy/)."
+      "body": "The form stores your message and your email address on this site's server, where the operator reads and answers it. Nothing is sent until you press Send, and the status line under the button says whether the message was stored. A wrong email address or a message under a few words is told beside the button, not after a wait. If you would rather not use the form, the email address in the footer reaches the same person."
     }
   ],
   "schema": {

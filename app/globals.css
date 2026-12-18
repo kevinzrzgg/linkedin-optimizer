@@ -69,6 +69,8 @@ a { color: var(--accent); }
 .scorer-progress { position: relative; height: 8px; border-radius: 999px; background: var(--track); overflow: hidden; margin-top: 16px; }
 .scorer-progress-fill { position: absolute; inset: 0; width: 60%; background: var(--accent); border-radius: inherit; }
 .scorer-progress-text { position: absolute; left: -999px; }
+.scorer-credit { margin: 10px 0 0; font-size: 13px; line-height: 1.4; color: var(--text-muted); }
+.scorer-credit a { color: var(--text-muted); text-decoration: underline; }
 
 /* Result */
 .scorer-empty { color: var(--text-muted); background: var(--surface-alt); border-radius: var(--radius-control); padding: 24px; min-height: 160px; display: grid; place-items: center; text-align: center; }
@@ -122,3 +124,14 @@ a { color: var(--accent); }
   .scorer-edits button { justify-self: start; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; scroll-behavior: auto !important; } }
+
+/* Contact form: one column, fields with a visible edge, status under the button. */
+form.ss-contact { display: grid; gap: var(--ss-related, 1rem); justify-items: start; max-inline-size: 36rem; }
+form.ss-contact > .ss-field { display: grid; gap: var(--space-3xs, .25rem); inline-size: 100%; min-inline-size: 0; }
+form.ss-contact > .ss-field > label { font-weight: 600; }
+form.ss-contact :is(input, textarea) { box-sizing: border-box; inline-size: 100%; min-block-size: var(--ss-control, 2.75rem); padding: .6em .8em; border: 2px solid var(--ink-2, #5b6b7a); border-radius: var(--radius-control, 8px); background: var(--paper, #fff); color: inherit; font: inherit; }
+form.ss-contact textarea { resize: vertical; }
+form.ss-contact :is(input, textarea):hover { border-color: var(--accent, #0a66c2); }
+form.ss-contact :is(input, textarea):focus-visible { outline: 3px solid var(--accent, #0a66c2); outline-offset: 2px; border-color: var(--accent, #0a66c2); }
+form.ss-contact .ss-primary:active { transform: translateY(1px); filter: brightness(.9); }
+form.ss-contact .contact-status { min-block-size: 1.5em; margin: 0; color: var(--ink-2, #5b6b7a); }

@@ -23,23 +23,23 @@
       "steps": [
         {
           "title": "Copy your profile text",
-          "body": "Open your LinkedIn profile and copy your headline, About section, work experience and the skills you list into the matching boxes. Plain text is enough."
+          "body": "Open your LinkedIn profile and copy your headline, About section, work experience and the skills you list into the first box. Plain text is enough: separate the sections with blank lines so each one is scored on its own."
         },
         {
           "title": "Paste the job description",
-          "body": "Use the full posting of the job you want, not only its title. A specific posting gives a specific list of missing keywords."
+          "body": "Use the full posting of the job you want, not only its title, in the second box. A specific posting gives a specific list of missing keywords."
         },
         {
           "title": "Read the score",
-          "body": "The score out of 100 comes first. It shows how much of this job's wording your four sections already cover."
+          "body": "Press Score my profile. The score out of 100 comes first, with a band name beside it. It shows how much of this job's wording your profile already covers."
         },
         {
           "title": "Read the missing keywords",
-          "body": "The words the job names and your profile does not are listed as job titles, skills and qualifications, so you know which kind of gap you are looking at."
+          "body": "The words the job names and your profile does not are listed as job titles, skills and qualifications, each with a count, so you know which kind of gap you are looking at. Each section of your profile is also marked strong, close or thin."
         },
         {
           "title": "Make the first edits and score again",
-          "body": "Each section gets one first edit, built from keywords you already match. Paste it into LinkedIn, then score the same profile against the same job to see the number move."
+          "body": "Each section gets one first edit, built only from keywords your profile already matches, with a Copy button beside it. Paste it into LinkedIn, then score the same profile against the same job to see the number move."
         }
       ]
     },
@@ -50,7 +50,7 @@
       "items": [
         {
           "title": "What is counted",
-          "body": "Job titles, skills and qualifications named in the posting, checked against the headline, summary, experience and skills you pasted. Benefits and company history in the posting are ignored."
+          "body": "Job titles, skills and qualifications named in the posting, checked against the headline, summary, experience and skills you pasted. Benefits and company history in the posting are ignored. The score is the share of those keywords your profile contains, rounded to a whole number."
         },
         {
           "title": "Why the posting's words matter",
@@ -216,7 +216,7 @@
         },
         {
           "title": "Changing your mind",
-          "body": "Cancelling a plan and refunds are covered in the [refund and cancellation policy](/refund/)."
+          "body": "Cancelling a plan and refunds are covered in the [refund policy](/refund/)."
         }
       ]
     },
@@ -257,6 +257,14 @@
     {
       "question": "Can a career coach use it for a client?",
       "answer": "Yes. Paste the client's headline, summary, experience and skills exactly as they appear, then the job description. Ask the client before using their text."
+    },
+    {
+      "question": "Where does my text go when I press Score my profile?",
+      "answer": "Nowhere. The score, the missing keywords and the first edits are all computed in your browser. The text you paste is not uploaded, stored or sent to a server."
+    },
+    {
+      "question": "Why did the tool ask for a longer job description?",
+      "answer": "The check needs the posting to name at least one job title, skill or qualification. A job title alone or a one-line note has no keywords to compare, so the tool says so under the job box instead of showing a score."
     }
   ],
   "schema": {

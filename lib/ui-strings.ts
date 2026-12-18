@@ -2,6 +2,8 @@
 import type { SiteLocale } from "./site-config";
 
 export type UiStrings = {
+  exampleCredit: string;
+  creditLicence: string;
   comingSoon: string;
   closingTitle: string;
   closingLabel: string;
@@ -16,6 +18,7 @@ export type UiStrings = {
   run: string;
   runWorking: string;
   notReady: string;
+  scoreOutOf: string; countLine: string; chipFound: string; chipMissing: string;
   addProfile: string;
   addJob: string;
   emptyResult: string;
@@ -48,6 +51,8 @@ export type UiStrings = {
 };
 
 const en: UiStrings = {
+  exampleCredit: "Example: the “Senior Operations Manager” profile and job post, a fictional sample written for this site by Linkedin Optimizer, licence",
+  creditLicence: "CC0 1.0",
   comingSoon: "Coming soon",
   closingTitle: "Check your profile",
   closingLabel: "Score my profile",
@@ -70,6 +75,8 @@ const en: UiStrings = {
   run: "Score my profile",
   runWorking: "Scoring your profile",
   notReady: "Paste both to score.",
+  scoreOutOf: "out of 100", countLine: "{matched} of {total} keywords from this job are in your profile.",
+  chipFound: "in your profile", chipMissing: "missing",
   addProfile: "Add your profile",
   addJob: "Add a job description",
   emptyResult: "Your score and the missing keywords appear here.",

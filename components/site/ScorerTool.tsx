@@ -52,7 +52,7 @@ export function ScorerTool({ ui }: { ui: UiStrings }) {
       const out = scoreProfile(profile, job);
       if ("error" in out) {
         if (out.error === "no-keywords") {
-          setNotice(ui.noKeywordsJob); setState("result"); setCopied(null);
+          setNotice(ui.noKeywordsJob); setState("error"); setCopied(null);
           window.setTimeout(() => document.getElementById("scorer-result")?.scrollIntoView({ block: "nearest", behavior: "smooth" }), 60);
           return;
         }
@@ -61,7 +61,7 @@ export function ScorerTool({ ui }: { ui: UiStrings }) {
         window.setTimeout(() => jobRef.current?.focus(), 0);
         return;
       }
-      setResult(out); setState("result");
+      setResult(out); setState("success");
       window.setTimeout(() => document.getElementById("scorer-result")?.scrollIntoView({ block: "nearest", behavior: "smooth" }), 60);
     }, 450);
   };
@@ -142,6 +142,10 @@ export function ScorerTool({ ui }: { ui: UiStrings }) {
           {profile || job ? <button type="button" className="ss-secondary scorer-clear" onClick={clear}>{ui.clear}</button> : null}
           <button type="button" className="ss-secondary scorer-example" data-shipsite-example onClick={fill}>{ui.trySample}</button>
         </div>
+        <p className="scorer-credit" data-shipsite-example-credit>
+          {ui.exampleCredit}{" "}
+          <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noreferrer">{ui.creditLicence}</a>
+        </p>
         {state === "working" ? (
           <div className="scorer-progress" role="progressbar" aria-label={ui.runWorking} aria-valuenow={60} aria-valuemin={0} aria-valuemax={100} data-progress>
             <span className="scorer-progress-fill" />
@@ -161,18 +165,18 @@ function Result({ result, ui, copied, onCopy }: { result: ScoreResult; ui: UiStr
   return (
     <div className="scorer-result scorer-notice" id="scorer-result" data-tool-output>
       <p className="scorer-score" role="img" aria-label={`${ui.scoreAria}: ${result.score} ${ui.scoreSuffix}`}>
-        <span className="scorer-score-num">{result.score}</span>
-        <span className="scorer-score-out">out of 100</span>
+        <span className="scorer-score-num">{result.score}</span>{" "}
+        <span className="scorer-score-out">{ui.scoreOutOf}</span>
       </p>
       <p className="scorer-band">{ui[BAND[band]]}</p>
-      <p className="scorer-count">{result.matched} of {result.total} keywords from this job are in your profile.</p>
+      <p className="scorer-count">{ui.countLine.replace("{matched}", String(result.matched)).replace("{total}", String(result.total))}</p>
       <h3 className="scorer-sub">{ui.keywordsTitle}</h3>
       <p className="scorer-lead">{ui.keywordsLead}</p>
       <ul className="scorer-chips" aria-label={ui.keywordsTitle}>
         {result.keywords.map((k) => (
           <li key={k.text} className={`chip chip-${k.found ? "matched" : "missing"}`}>
             {k.text}
-            <span className="ss-sr-only">: {k.found ? ui.matched : ui.missing}</span>
+            <span className="ss-sr-only">{k.found ? `: ${ui.chipFound}` : `: ${ui.chipMissing}`}</span>
           </li>
         ))}
       </ul>

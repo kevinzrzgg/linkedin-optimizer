@@ -11,7 +11,7 @@ export function LegalPage({ content, config, language }: LegalProps) {
   const ui = uiStringsFor(language);
   return (
     <SiteChrome config={config}>
-      <article className="ss-section ss-inner-hero">
+      <article className="ss-section ss-lines ss-inner-hero">
         <div className="ss-container">
           <h1 className="inner-title">{content.h1}</h1>
           {content.heroText ? <div className="inner-lead">{copyText(content.heroText, ui)}</div> : null}
