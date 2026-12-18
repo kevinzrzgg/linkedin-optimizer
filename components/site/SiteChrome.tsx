@@ -25,9 +25,9 @@ function SiteLink({ href, label, pathname }: LinkLike & { pathname: string }) {
 }
 
 /** The brand mark from the config, the nav as one row, and nothing else: a free tool has no account and no cart. */
-export function SiteHeader({ config }: { config: SiteConfig }) {
+export function SiteHeader({ config, currentPath }: { config: SiteConfig; currentPath?: string }) {
   const ui = uiStringsFor(config.language);
-  const pathname = usePathname() || "/";
+  const pathname = currentPath ?? usePathname() ?? "/";
   const links: LinkLike[] = config.nav.filter((l) => l.label !== "Contact");
   const contact = config.nav.find((l) => l.href === "/contact/") ?? { label: "Contact", href: "/contact/" };
   return (
