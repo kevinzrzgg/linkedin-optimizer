@@ -1,0 +1,38 @@
+{
+  "title": "Terms of Service | Linkedin Optimizer",
+  "description": "The terms for using Linkedin Optimizer's free profile score, paid rewrite plans and account, including renewals and cancellation.",
+  "h1": "Terms of Service",
+  "heroText": "By using this site you agree to the terms below. They are short because the site is simple: a free scorer, paid rewrites and an account.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "the-service",
+      "title": "What the service is",
+      "body": "Linkedin Optimizer compares text you paste with a job description and returns a score, missing keywords and suggested edits. Suggestions are guidance, not a promise of interviews, replies from recruiters or a better search ranking."
+    },
+    {
+      "id": "your-content",
+      "title": "Text you paste",
+      "body": "You confirm that the profile text you paste is your own or that you may use it. You keep ownership of everything you write here, and this site claims no rights over it. The [privacy policy](/privacy/) says where that text goes."
+    },
+    {
+      "id": "paid-plans",
+      "title": "Paid plans",
+      "body": "Subscriptions renew automatically until cancelled, and a one-time pack does not renew. Prices, allowances and the first-month offer are listed on the [pricing page](/pricing/), and how cancellation works is on the [refund and cancellation page](/refund/). Rewrite allowances are for your own use and are not resold or shared."
+    },
+    {
+      "id": "independence",
+      "title": "An independent site",
+      "body": "Linkedin Optimizer is an independent site run by its owner. It is not affiliated with, endorsed by or sponsored by LinkedIn Corporation. LinkedIn is a trademark of its owner, named here only to describe what the tool works with."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Service",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Linkedin Optimizer"
+    }
+  }
+}

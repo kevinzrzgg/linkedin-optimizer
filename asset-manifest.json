@@ -1,0 +1,21 @@
+{
+  "available": [
+    "/images/marked-resume.png",
+    "/images/vision-manifest.json",
+    "/images/entities/example-senior-ops-manager.svg",
+    "/images/entities/example-supply-chain.svg",
+    "/images/entities/example-vendor-management.svg",
+    "/images/entities/example-lean-six-sigma.svg",
+    "/images/entities/example-budget-forecasting.svg",
+    "/images/entities/example-process-improvement.svg",
+    "/images/entities/profile-score-and-missing-keywords.svg",
+    "/images/entities/cloud-rewrites.svg",
+    "/images/entities/unused-rewrites.svg",
+    "/images/entities/renews.svg",
+    "/images/entities/sign-in-needed.svg",
+    "/images/entities/where-your-text-is-processed.svg",
+    "/images/entities/cookie-sign-in.svg",
+    "/images/entities/cookie-checkout.svg"
+  ],
+  "missing": []
+}

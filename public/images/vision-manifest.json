@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-18T06:06:21.136Z",
+  "assets": {
+    "/images/marked-resume.png": {
+      "path": "/images/marked-resume.png",
+      "width": 1880,
+      "height": 1253,
+      "orientation": "landscape",
+      "dominantColors": [
+        "#d9dad8",
+        "#b8b9b7",
+        "#c8c9c8",
+        "#e8e9e6",
+        "#e5e3de"
+      ],
+      "contentDescription": "A hand holds a teal highlighter over an open textbook page with dense printed text, formulas, and a yellow highlighted line; glasses and pens lie on the desk.",
+      "subjectTags": [
+        "highlighter",
+        "hand",
+        "textbook",
+        "studying",
+        "desk",
+        "glasses"
+      ],
+      "composition": "full-scene",
+      "textDensity": "some",
+      "qualityScore": 85,
+      "suitableRoles": [
+        "hero-subject",
+        "section-media",
+        "gallery-media"
+      ],
+      "usage": "page",
+      "annotator": "vlm",
+      "annotatedAt": "2026-12-18T06:06:21.136Z",
+      "sourceEtag": "da77da71f07680298af65242187596d4"
+    }
+  },
+  "vision": {
+    "lastVlmSuccessAt": "2026-12-18T06:06:21.136Z"
+  }
+}

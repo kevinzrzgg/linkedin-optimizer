@@ -1,0 +1,55 @@
+{
+  "title": "Privacy Policy | Linkedin Optimizer",
+  "description": "How Linkedin Optimizer handles your LinkedIn profile text, job descriptions, rewrite requests, account details and payments.",
+  "h1": "Privacy Policy",
+  "heroText": "This policy covers the free profile scorer, the paid rewrites, your account and this site's contact form. It is written around one question: where does your text go?",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "free-score",
+      "title": "The free profile score",
+      "body": "When you paste a profile and a job description into [the scorer](/), both texts are compared in your own browser. They are not uploaded to this site or to any other server."
+    },
+    {
+      "id": "cloud-rewrites",
+      "title": "Cloud rewrites",
+      "body": "A paid rewrite is different: the section you ask to have rewritten and your job description are sent to this site's server and passed to a cloud text model so it can write the new version. If you never buy rewrites, none of your text makes that trip.",
+      "items": [
+        {
+          "title": "What is sent",
+          "body": "Only the section being rewritten and the job description you pasted. Your name and profile URL are not part of the request unless you typed them into that section."
+        }
+      ]
+    },
+    {
+      "id": "account-and-payments",
+      "title": "Your account and payments",
+      "body": "Signing in stores your email address, your plan, the date it renews and how many rewrites you have used. Card details go directly to the payment processor, Stripe, and never touch this site.",
+      "items": [
+        {
+          "title": "Keeping you signed in",
+          "body": "A small cookie on your browser remembers the signed-in session. Clearing your browser's cookies signs you out."
+        }
+      ]
+    },
+    {
+      "id": "contact-messages",
+      "title": "Messages you send",
+      "body": "Whatever you type into the [contact form](/contact/) and its email address are stored so the message can be read and answered. Leave profile text out of a message unless it is needed to explain the problem."
+    },
+    {
+      "id": "your-rights",
+      "title": "Deleting your data",
+      "body": "Ask through the [contact form](/contact/) with your account email. Your account, saved messages and rewrite history are then removed, and a paid plan stops renewing once cancelled from [your account](/account/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Linkedin Optimizer"
+    }
+  }
+}

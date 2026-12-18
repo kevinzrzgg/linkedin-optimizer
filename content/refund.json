@@ -1,0 +1,39 @@
+{
+  "title": "Refund and Cancellation | Linkedin Optimizer",
+  "description": "How to cancel a Linkedin Optimizer plan, what happens to your rewrites after cancelling, and how to ask for a refund.",
+  "h1": "Refund and Cancellation",
+  "heroText": "You can cancel a plan at any time from your account, and a rewrite pack needs no cancellation at all.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "cancelling",
+      "title": "Cancelling a plan",
+      "body": "Open [your account](/account/) and press cancel next to your plan. Cancelling stops the next charge; it does not end the plan early.",
+      "items": [
+        {
+          "title": "What you keep",
+          "body": "Unused rewrites stay usable until the end of the period you already paid for. After that date the account returns to the free tool."
+        }
+      ]
+    },
+    {
+      "id": "packs",
+      "title": "One-time packs",
+      "body": "A pack is charged once and never renews, so there is nothing to cancel. Its rewrites stay in your account until you use them."
+    },
+    {
+      "id": "refunds",
+      "title": "Asking for a refund",
+      "body": "Each request is looked at individually. Write through the [contact form](/contact/) with the email you paid with, the plan or pack and the date of the charge, and say how many rewrites you have used. A cancelled plan's request is judged on the rewrites already used."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund and Cancellation",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Linkedin Optimizer"
+    }
+  }
+}

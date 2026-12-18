@@ -1,0 +1,38 @@
+{
+  "title": "Your Account | Linkedin Optimizer",
+  "description": "Your Linkedin Optimizer account: current plan, rewrites left this month, pack rewrites, billing date and the cancel button.",
+  "h1": "Your Account",
+  "heroText": "This page shows your plan, your rewrites and your billing date in one place, and holds the cancel button.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-you-see",
+      "title": "What is shown",
+      "body": "Each line below is updated when a rewrite is used or a payment succeeds.",
+      "items": [
+        {
+          "title": "Plan and rewrites",
+          "body": "Your current plan, the rewrites used this month and the date they reset. Pack rewrites are listed separately, with no reset date."
+        },
+        {
+          "title": "Billing",
+          "body": "Your next charge date and the price. From here the cancel button stops renewal, as described on the [refund and cancellation page](/refund/)."
+        }
+      ]
+    },
+    {
+      "id": "no-plan",
+      "title": "No plan yet",
+      "body": "If the page shows no plan, you are signed in without a purchase. The free [scorer](/) works without one, and the [pricing page](/pricing/) lists what a plan adds."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Your Account",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Linkedin Optimizer"
+    }
+  }
+}

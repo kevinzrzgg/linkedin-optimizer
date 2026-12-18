@@ -1,0 +1,79 @@
+{
+  "title": "Contact Linkedin Optimizer",
+  "description": "Write to Linkedin Optimizer about a score that looks wrong, a missing feature, a plan or billing question, or a privacy request, and what to include.",
+  "h1": "Contact Linkedin Optimizer",
+  "heroText": "Use the form on this page to write. Messages arrive at the site and are kept until they are answered, so you do not need to repeat yourself.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write",
+      "title": "What to include",
+      "body": "A message with the right details can be answered in one reply. Pick the kind closest to yours.",
+      "items": [
+        {
+          "title": "A score that looks wrong",
+          "body": "Paste the headline, About section (your LinkedIn summary), experience and skills you used, plus the job description, the score you got, and what you expected. Say which missing keyword surprised you."
+        },
+        {
+          "title": "A missing feature",
+          "body": "Describe the result you wanted, such as a rewrite of a section the [tool](/) does not cover, and the job you were trying to get done."
+        },
+        {
+          "title": "A plan or billing question",
+          "body": "Add the email address you paid with, your plan and the date of the charge. For cancellations, [your account](/account/) has its own button."
+        },
+        {
+          "title": "A privacy or deletion request",
+          "body": "Add the email address of your account and whether you want your saved messages, your rewrite history or the whole account removed."
+        }
+      ]
+    },
+    {
+      "id": "what-not-to-write",
+      "title": "What this site cannot help with",
+      "body": "Linkedin Optimizer is run by one person and scores pasted text only.",
+      "items": [
+        {
+          "title": "Access to your LinkedIn account",
+          "body": "A locked profile or a hacked login goes to LinkedIn's own support. Nothing here can change your profile for you."
+        },
+        {
+          "title": "Writing your whole profile",
+          "body": "The tool gives one first edit per section. For a full hand-written profile, use the [rewrite plans](/pricing/) or a professional writer."
+        },
+        {
+          "title": "Job applications",
+          "body": "Questions about a specific opening, an employer or a referral go to that employer."
+        }
+      ]
+    },
+    {
+      "id": "what-to-expect",
+      "title": "Who reads it",
+      "body": "The owner of the site reads every message and replies to the address you give. The site is independent and has no support team, so a reply can take a few days. How your message is stored is in the [privacy policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "name": "Linkedin Optimizer",
+        "@id": "https://site.example/#organization",
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "contactType": "customer support",
+          "url": "https://site.example/contact/"
+        }
+      },
+      {
+        "@type": "WebSite",
+        "name": "Linkedin Optimizer",
+        "url": "https://site.example/",
+        "publisher": {
+          "@id": "https://site.example/#organization"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "title": "Linkedin Optimizer: Free LinkedIn Profile Score & Keyword Check",
+  "description": "Paste your LinkedIn profile and a job description. Get a free score out of 100, the missing keywords and one first edit per section. No sign-in.",
+  "h1": "Linkedin Optimizer: free profile score",
+  "heroText": "Paste your LinkedIn headline, summary, experience and skills, then paste the job description. This LinkedIn optimizer gives you a score out of 100, the job-title, skill and qualification keywords the job asks for that your profile lacks, and one first edit for each section. The check is free, needs no sign-in, and runs in your browser, so your text is never uploaded.",
+  "ctas": [
+    {
+      "label": "Score my profile",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "See plans and prices",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "You paste two pieces of text and read one result. Running the check again after every round of edits is the point.",
+      "steps": [
+        {
+          "title": "Copy your profile text",
+          "body": "Open your LinkedIn profile and copy your headline, About section, work experience and the skills you list into the matching boxes. Plain text is enough."
+        },
+        {
+          "title": "Paste the job description",
+          "body": "Use the full posting of the job you want, not only its title. A specific posting gives a specific list of missing keywords."
+        },
+        {
+          "title": "Read the score",
+          "body": "The score out of 100 comes first. It shows how much of this job's wording your four sections already cover."
+        },
+        {
+          "title": "Read the missing keywords",
+          "body": "The words the job names and your profile does not are listed as job titles, skills and qualifications, so you know which kind of gap you are looking at."
+        },
+        {
+          "title": "Make the first edits and score again",
+          "body": "Each section gets one first edit, built from keywords you already match. Paste it into LinkedIn, then score the same profile against the same job to see the number move."
+        }
+      ]
+    },
+    {
+      "id": "scoring",
+      "title": "What the score means",
+      "body": "The number is a keyword match for one job, not a grade of your career. The same profile scores differently against a different posting.",
+      "items": [
+        {
+          "title": "What is counted",
+          "body": "Job titles, skills and qualifications named in the posting, checked against the headline, summary, experience and skills you pasted. Benefits and company history in the posting are ignored."
+        },
+        {
+          "title": "Why the posting's words matter",
+          "body": "Recruiters search for the job titles, skills and qualifications their roles need, as [Jobscan's guide](https://www.jobscan.co/linkedin-optimization) puts it. A profile that uses the posting's words is the one a search returns."
+        },
+        {
+          "title": "What a good score is",
+          "body": "There is no pass mark. Treat your first score as a baseline: the number to beat is your own, on the same job, after each round of edits."
+        },
+        {
+          "title": "Why two jobs score differently",
+          "body": "A senior posting names tools and duties a junior one never mentions. A wide gap between two scores shows which of two roles your profile fits better in words."
+        },
+        {
+          "title": "If a result looks wrong",
+          "body": "Send the text you pasted and the result you expected through the [contact page](/contact/) so it can be checked."
+        }
+      ]
+    },
+    {
+      "id": "common-findings",
+      "title": "Three common findings, and the edit each asks for",
+      "body": "Reviews of real profiles keep landing on the same three weaknesses, as [Resume Worded's review guide](https://www.resumeworded.com/linkedin-review/) describes them. Each has a first edit you can make before you score again.",
+      "items": [
+        {
+          "title": "A headline that is only a job title",
+          "body": "A line such as Operations Manager says nothing about your field. Add your specialty in the words people in it would use to look for you."
+        },
+        {
+          "title": "A summary that could describe anyone",
+          "body": "Experienced professional with a strong track record gives a reader no work, skills or outcomes to remember. Say what you do, name the skills you use and give one outcome you can stand behind."
+        },
+        {
+          "title": "A vague current job title",
+          "body": "Consultant leaves your field unclear to anyone filtering by job title. Describe the role you actually hold, with its function, and do not invent one."
+        }
+      ]
+    },
+    {
+      "id": "where-keywords-go",
+      "title": "Where missing keywords belong",
+      "body": "Each gap on the list has a natural home. Put it where the reader of that section is already looking for it.",
+      "items": [
+        {
+          "title": "Headline",
+          "body": "LinkedIn allows up to 220 characters, per [Jobscan](https://www.jobscan.co/linkedin-optimization). Lead with the role recruiters type, then your specialty."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example",
+      "body": "This sample checks a short profile against a supply chain job posting. The names are made up to show the shape of a result; your lists come from your own text.",
+      "table": {
+        "caption": "Sample result for an operations manager applying to a supply chain role",
+        "columns": [
+          "Job keyword",
+          "Kind",
+          "In the profile",
+          "Where it goes"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Senior Operations Manager",
+              "Job title",
+              "No",
+              "Start of the headline"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "example-senior-ops-manager",
+            "observedAt": "2026-12-18"
+          },
+          {
+            "cells": [
+              "Supply chain",
+              "Skill",
+              "No",
+              "Headline and first line of the summary"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "example-supply-chain",
+            "observedAt": "2026-12-18"
+          },
+          {
+            "cells": [
+              "Vendor management",
+              "Skill",
+              "Yes, in experience",
+              "Also add it to the skills section"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "example-vendor-management",
+            "observedAt": "2026-12-18"
+          },
+          {
+            "cells": [
+              "Lean Six Sigma",
+              "Qualification",
+              "No",
+              "Experience, beside the role where you used it"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "example-lean-six-sigma",
+            "observedAt": "2026-12-18"
+          },
+          {
+            "cells": [
+              "Budget forecasting",
+              "Skill",
+              "No",
+              "The experience entry that already mentions budgets"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "example-budget-forecasting",
+            "observedAt": "2026-12-18"
+          },
+          {
+            "cells": [
+              "Process improvement",
+              "Skill",
+              "Yes",
+              "Keep it: it already matches"
+            ],
+            "status": "unconfirmed",
+            "recordKey": "example-process-improvement",
+            "observedAt": "2026-12-18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "first-edit-examples",
+      "title": "What a first edit looks like",
+      "body": "A first edit rearranges words your profile already contains, so it never asks you to claim something new. Use each one only where it is true.",
+      "items": [
+        {
+          "title": "Headline: from a job title to a searchable line",
+          "body": "Before: Operations Manager. After: Operations Manager | Vendor Management, Process Improvement. Both terms came from the experience entries."
+        },
+        {
+          "title": "Summary: from a platitude to a fact",
+          "body": "Before: Experienced professional with a strong track record of delivering results. After: Operations manager who renegotiated vendor contracts and cut onboarding time."
+        },
+        {
+          "title": "Experience: from a duty to a result",
+          "body": "Before: Responsible for vendor contracts. After: Managed vendor contracts for 12 suppliers. Change the number to your own, or leave the duty as it was."
+        }
+      ]
+    },
+    {
+      "id": "paid-rewrite",
+      "title": "What the paid rewrite adds",
+      "body": "The first edits are built from words already in your profile. A paid rewrite sends your profile and the job description to our server, where a stronger cloud model writes a full headline and summary for that job, ready to paste.",
+      "items": [
+        {
+          "title": "It is never free",
+          "body": "There is no free trial of the rewrite. It comes with the monthly or yearly plan, or as a one-off pack, on the [pricing page](/pricing/)."
+        },
+        {
+          "title": "When it is worth paying",
+          "body": "If you apply to many jobs and want written copy for each, a monthly plan suits you. A one-off pack suits a short job search."
+        },
+        {
+          "title": "Changing your mind",
+          "body": "Cancelling a plan and refunds are covered in the [refund and cancellation policy](/refund/)."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "Limits",
+      "body": "The tool is deliberately narrow. These are the things it will not do.",
+      "items": [
+        {
+          "title": "English only",
+          "body": "Job descriptions and profiles in other languages are not scored. Use it on English postings and English profile text."
+        },
+        {
+          "title": "Pasted text only",
+          "body": "It does not connect to your account, read your profile URL or see your photo, recommendations or connections. There is nothing to install."
+        },
+        {
+          "title": "No posting or follower growth",
+          "body": "It helps job seekers get found. It does not write posts, schedule content or measure an audience."
+        },
+        {
+          "title": "No promise of interviews",
+          "body": "A score cannot guarantee recruiter views, messages or offers. It shows a word gap and how to close it."
+        },
+        {
+          "title": "An independent site",
+          "body": "Linkedin Optimizer is not affiliated with LinkedIn. The terms of use are on the [terms page](/terms/), and how each check handles your text is set out in the [privacy policy](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Check your profile now",
+      "body": "Paste your profile and one job description above to see your score and what to change first."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can a career coach use it for a client?",
+      "answer": "Yes. Paste the client's headline, summary, experience and skills exactly as they appear, then the job description. Ask the client before using their text."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can a career coach use it for a client?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Paste the client's headline, summary, experience and skills exactly as they appear, then the job description. Ask the client before using their text."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

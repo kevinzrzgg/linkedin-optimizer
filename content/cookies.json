@@ -1,0 +1,104 @@
+{
+  "title": "Linkedin Optimizer cookie policy",
+  "description": "Which cookies Linkedin Optimizer sets (sign-in and checkout), what it never stores in one, and how to delete them in your browser.",
+  "h1": "Linkedin Optimizer cookie policy",
+  "heroText": "This page lists the cookies Linkedin Optimizer sets and what each one is for. The free profile score and keyword check run in your browser on your own device, with no sign-in and no usage count, so you can use the tool without accepting a single cookie.",
+  "ctas": [
+    {
+      "label": "Score my profile for free",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cookies-this-site-sets",
+      "title": "Cookies this site sets",
+      "body": "Only two kinds are set, and each one appears only after you do something that needs it.",
+      "table": {
+        "caption": "Cookies set by Linkedin Optimizer",
+        "columns": [
+          "Cookie",
+          "What it does",
+          "When it is set"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Sign-in cookie",
+              "Keeps you signed in so your account page and plan are remembered.",
+              "When you sign in or complete a purchase."
+            ],
+            "status": "working",
+            "recordKey": "cookie-sign-in",
+            "observedAt": "2026-12-18"
+          },
+          {
+            "cells": [
+              "Checkout cookie",
+              "Lets the payment provider, Stripe, keep one checkout open until it is finished or abandoned.",
+              "When you open a checkout from the pricing page."
+            ],
+            "status": "working",
+            "recordKey": "cookie-checkout",
+            "observedAt": "2026-12-18"
+          }
+        ],
+        "lastCheckedAt": "2026-12-18"
+      }
+    },
+    {
+      "id": "what-never-goes-in-a-cookie",
+      "title": "What never goes in a cookie",
+      "body": "Your profile text is not a cookie. The headline, summary, work experience and skills you paste are read on your device to produce the score and the keyword match, and are not stored in a cookie or sent anywhere.",
+      "items": [
+        {
+          "title": "No advertising cookies",
+          "body": "This site shows no ads, so it sets no advertising or ad-targeting cookies."
+        },
+        {
+          "title": "No recruiter data",
+          "body": "Nothing here tracks who views your profile or how you appear in a recruiter search; only LinkedIn itself holds that."
+        },
+        {
+          "title": "Cloud rewrites are different",
+          "body": "A paid rewrite sends your text to the site's server, which is data processing rather than a cookie. Details are in the [privacy policy](/privacy/)."
+        }
+      ]
+    },
+    {
+      "id": "manage-and-delete",
+      "title": "Manage and delete cookies",
+      "body": "Your browser can show, block or delete these cookies at any time. If you came here from a profile URL or a pasted profile, the result on the [free tool](/) is unaffected either way.",
+      "steps": [
+        {
+          "title": "Delete them in your browser",
+          "body": "Use your browser's cookie settings for this site. Removing the sign-in cookie signs you out; you can sign in again on [your account page](/account/)."
+        },
+        {
+          "title": "Block them",
+          "body": "Blocking all cookies keeps the free tool working, since it needs none. Signing in and checking out may not work without the two listed above."
+        },
+        {
+          "title": "Ask a question",
+          "body": "If something on this page does not match what your browser shows, write through the form on the [contact page](/contact/). Include your browser, the page you were on and the cookie name you saw."
+        }
+      ]
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Linkedin Optimizer cookie policy",
+    "url": "https://site.example/cookies/",
+    "isPartOf": {
+      "@type": "WebSite",
+      "name": "Linkedin Optimizer",
+      "url": "https://site.example/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Linkedin Optimizer"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Linkedin Optimizer",
+  "short_name": "Linkedin Optimizer",
+  "description": "Paste your LinkedIn profile and a job description to see your score, the keywords recruiters search for that you are missing, and a headline you can use. Free, no sign-up.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#d4e642",
+  "theme_color": "#d4e642",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

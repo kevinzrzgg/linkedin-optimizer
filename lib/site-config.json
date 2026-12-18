@@ -1,0 +1,1373 @@
+{
+  "title": "Linkedin Optimizer – Free LinkedIn Profile Score & Keyword Gap Check",
+  "description": "Paste your LinkedIn profile and a job description to see your score, the keywords recruiters search for that you are missing, and a headline you can use. Free, no sign-up.",
+  "brandName": "Linkedin Optimizer",
+  "domain": "linkedin-optimizer.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Linkedin Optimizer: Free LinkedIn Profile Score & Keyword Check",
+    "description": "Paste your LinkedIn profile and a job description. Get a free score out of 100, the missing keywords and one first edit per section. No sign-in.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Optimizer",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "8d34fefdad1ff9deb5fcb660fe7482d953a249c0b4f13e3f489840bbfac3fa8c",
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:9cf428b4b24ec3d7e4a12e13e7abc9700cb541d639d4aab5983a598c6f7fe731",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-18"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Linkedin Optimizer pricing: plans and rewrite packs",
+    "description": "See Linkedin Optimizer pricing: a free profile score, a Pro plan with 40 cloud rewrites a month, or a one-time pack of 10 rewrites. Cancel anytime.",
+    "index": true,
+    "canonical": "/pricing/",
+    "navLabel": "Pricing",
+    "role": "pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "42f40bcb270af4eb361e341afcd1645463c3f945f90f7f03dbc821e2b61f8a1f",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:79a3cfc88e7f1bff5db36d8389182e486235bfc111621950a7204b6e94be8c55",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-18"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Contact Linkedin Optimizer",
+    "description": "Write to Linkedin Optimizer about a score that looks wrong, a missing feature, a plan or billing question, or a privacy request, and what to include.",
+    "index": true,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/contact/",
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": "5db6173ea6609a7ba1cb293735da3bcef067fe2254f79a99b56dd2a0efcd3d58",
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:da432865e78a20e2b6b55b26fdad861806520b028859858521a7275b581b22f3",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-18"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Privacy Policy | Linkedin Optimizer",
+    "description": "How Linkedin Optimizer handles your LinkedIn profile text, job descriptions, rewrite requests, account details and payments.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:15a456f22bb0b5f3e8cb6922714c48c6f50423bc90bed0f7dda54a017e49e99a",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-18"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Terms of Service | Linkedin Optimizer",
+    "description": "The terms for using Linkedin Optimizer's free profile score, paid rewrite plans and account, including renewals and cancellation.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:979eacfa0e3db8a1cd531047d9d09119c73bafef579f44fb35ff645eb3201841",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-18"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Refund and Cancellation | Linkedin Optimizer",
+    "description": "How to cancel a Linkedin Optimizer plan, what happens to your rewrites after cancelling, and how to ask for a refund.",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "Refunds",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:cfa9cfcea8efe5f2e8c0df6ce50136119eb06f2b3d73fd24700be8ef000420f2",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-18"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Linkedin Optimizer cookie policy",
+    "description": "Which cookies Linkedin Optimizer sets (sign-in and checkout), what it never stores in one, and how to delete them in your browser.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Linkedin Optimizer cookie policy",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:a714016a4d926bce3a483a960672029f5743fa4880cfdd18ecfb947afd7bf1c5",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-18"
+  }
+],
+  "nav": [
+  {
+    "label": "Optimizer",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#d4e642",
+  "surface": "#f6f8ea",
+  "text": "#13251c",
+  "accent": "#123b2b",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "layoutArchetype": "a full-width tool stage, then wide reading rows with their e",
+  "navigationModel": "three header links (Optimizer, Pricing, Contact) grouped aft",
+  "heroComposition": "one compact title line, then one workbench card filling the",
+  "radiusFamily": "14px on cards, tables and photos; 10px on buttons and fields",
+  "buttonGeometry": "48px tall, 10px corners, flat ink fill with pale label",
+  "surfaceTreatment": "a pale green surface sits flat on the lime field, no border,",
+  "backgroundTexture": "none: a flat highlighter-lime field; the only drawn marks ar",
+  "dataDisplay": "the score as one large figure with ‘out of 100’; keywords as",
+  "iconLanguage": "no icons; a keyword's kind is written in words",
+  "sectionSequence": [
+    "tool-stage-with-intro-beneath",
+    "how-it-works-beside-the-sample-table",
+    "what-the-score-means-beside-the-three-findings-and-one-photo",
+    "where-keywords-go-and-first-edits-beside-the-paid-rewrite-note",
+    "limits",
+    "question",
+    "hand-back-to-the-tool"
+  ],
+  "density": "comfortable",
+  "motion": "subtle",
+  "motionMotifs": [
+    "result arrives with a short fade and rise",
+    "button answers hover with a brighter fill and 2px ring",
+    "progress bar fills under the button while scoring"
+  ],
+  "typeScale": 1.5,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 88,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#d4e642",
+    "surface": "#f6f8ea",
+    "text": "#13251c",
+    "accent": "#123b2b",
+    "secondary": "#3f4d18",
+    "gradient": {
+      "angle": 150,
+      "from": "#bdd13f",
+      "to": "#9ab33b"
+    },
+    "font": "'Albert Sans',system-ui,sans-serif",
+    "headingFont": "'Familjen Grotesk','Albert Sans',sans-serif"
+  },
+  "variantDefaults": {
+    "hero": "one compact line that reads as the tool's title; nothing els",
+    "tool": "paste bench: two tall boxes left, the recruiter filter line",
+    "cards": "titled paragraphs on the pale surface, no icons, no borders",
+    "faq": "question in body-bold, answer in reading text, no boxes",
+    "actions": "one filled ink button saying the tool's own verb, anchored t"
+  },
+  "aestheticDirection": "marked posting: highlighter-lime field, ink-green pen, fille",
+  "customDialect": {
+    "space": {
+      "related": 1,
+      "group": 1.1,
+      "section": 1.2
+    },
+    "headingTracking": "-0.01em",
+    "displayFloorBoost": 1.05,
+    "textureOpacity": 0,
+    "motion": {
+      "duration": 0.6,
+      "distance": 1,
+      "ease": "cubic-bezier(0.3,0,0.2,1)"
+    }
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "Your score is a word gap, not a verdict.",
+    "lede": "Paste your profile and a job description for a score out of 100, the keywords you lack and one first edit per section."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "hero",
+        "label": "one compact line: Linkedin Optimizer: free profile score",
+        "emphasis": "lead"
+      },
+      {
+        "type": "tool",
+        "variant": "paste bench: two tall paste boxes stacked on the left, the r",
+        "capability": "profile-scorer",
+        "motion": "score and chips fade and rise 4px when the result lands"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "steps",
+                "source": "how-it-works"
+              }
+            ]
+          },
+          {
+            "type": "aside",
+            "span": 5,
+            "children": [
+              {
+                "type": "table",
+                "variant": "evidence table beside the steps, ink header, tabular figures",
+                "source": "worked-example"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "prose",
+                "source": "scoring"
+              }
+            ]
+          },
+          {
+            "type": "aside",
+            "span": 5,
+            "children": [
+              {
+                "type": "cards",
+                "variant": "three plain titled paragraphs on the surface, no icons",
+                "source": "common-findings"
+              },
+              {
+                "type": "media",
+                "variant": "column-width photograph, credit in small quiet type"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "group",
+            "span": 7,
+            "children": [
+              {
+                "type": "prose",
+                "source": "where-keywords-go"
+              },
+              {
+                "type": "prose",
+                "source": "first-edit-examples"
+              }
+            ]
+          },
+          {
+            "type": "aside",
+            "span": 5,
+            "children": [
+              {
+                "type": "prose",
+                "variant": "a quiet surface block linking to pricing",
+                "source": "paid-rewrite",
+                "emphasis": "quiet"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "prose",
+        "source": "limitations"
+      },
+      {
+        "type": "faq",
+        "variant": "question in body-bold, answer in reading text, no boxes"
+      },
+      {
+        "type": "actions",
+        "variant": "one filled ink button saying Score my profile, anchored to t",
+        "source": "closing"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "emphasis": "lead"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 12,
+              "children": [
+                {
+                  "type": "actions",
+                  "variant": "one underlined link: Score a profile free"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 4,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "Free column: $0 and what it gives, outline sign-up quieter",
+                  "source": "plans"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "table",
+          "variant": "rows grouped, recommended column tinted",
+          "source": "comparison"
+        },
+        {
+          "type": "faq",
+          "variant": "collapsed questions",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/contact/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "emphasis": "lead"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "what-to-write"
+                }
+              ]
+            },
+            {
+              "type": "aside",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "what-not-to-write"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "what-to-expect"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "label": "one compact line: Linkedin Optimizer: free profile score",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "paste bench: two tall paste boxes stacked on the left, the r",
+          "capability": "profile-scorer",
+          "motion": "score and chips fade and rise 4px when the result lands"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "steps",
+                  "source": "how-it-works"
+                }
+              ]
+            },
+            {
+              "type": "aside",
+              "span": 5,
+              "children": [
+                {
+                  "type": "table",
+                  "variant": "evidence table beside the steps, ink header, tabular figures",
+                  "source": "worked-example"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "scoring"
+                }
+              ]
+            },
+            {
+              "type": "aside",
+              "span": 5,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "three plain titled paragraphs on the surface, no icons",
+                  "source": "common-findings"
+                },
+                {
+                  "type": "media",
+                  "variant": "column-width photograph, credit in small quiet type"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "where-keywords-go"
+                },
+                {
+                  "type": "prose",
+                  "source": "first-edit-examples"
+                }
+              ]
+            },
+            {
+              "type": "aside",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "a quiet surface block linking to pricing",
+                  "source": "paid-rewrite",
+                  "emphasis": "quiet"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "limitations"
+        },
+        {
+          "type": "faq",
+          "variant": "question in body-bold, answer in reading text, no boxes"
+        },
+        {
+          "type": "actions",
+          "variant": "one filled ink button saying Score my profile, anchored to t",
+          "source": "closing"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/login/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "label": "one compact line: Linkedin Optimizer: free profile score",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "paste bench: two tall paste boxes stacked on the left, the r",
+          "capability": "profile-scorer",
+          "motion": "score and chips fade and rise 4px when the result lands"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "steps",
+                  "source": "how-it-works"
+                }
+              ]
+            },
+            {
+              "type": "aside",
+              "span": 5,
+              "children": [
+                {
+                  "type": "table",
+                  "variant": "evidence table beside the steps, ink header, tabular figures",
+                  "source": "worked-example"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "scoring"
+                }
+              ]
+            },
+            {
+              "type": "aside",
+              "span": 5,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "three plain titled paragraphs on the surface, no icons",
+                  "source": "common-findings"
+                },
+                {
+                  "type": "media",
+                  "variant": "column-width photograph, credit in small quiet type"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "where-keywords-go"
+                },
+                {
+                  "type": "prose",
+                  "source": "first-edit-examples"
+                }
+              ]
+            },
+            {
+              "type": "aside",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "a quiet surface block linking to pricing",
+                  "source": "paid-rewrite",
+                  "emphasis": "quiet"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "limitations"
+        },
+        {
+          "type": "faq",
+          "variant": "question in body-bold, answer in reading text, no boxes"
+        },
+        {
+          "type": "actions",
+          "variant": "one filled ink button saying Score my profile, anchored to t",
+          "source": "closing"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "/account/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "label": "one compact line: Linkedin Optimizer: free profile score",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "paste bench: two tall paste boxes stacked on the left, the r",
+          "capability": "profile-scorer",
+          "motion": "score and chips fade and rise 4px when the result lands"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "steps",
+                  "source": "how-it-works"
+                }
+              ]
+            },
+            {
+              "type": "aside",
+              "span": 5,
+              "children": [
+                {
+                  "type": "table",
+                  "variant": "evidence table beside the steps, ink header, tabular figures",
+                  "source": "worked-example"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "scoring"
+                }
+              ]
+            },
+            {
+              "type": "aside",
+              "span": 5,
+              "children": [
+                {
+                  "type": "cards",
+                  "variant": "three plain titled paragraphs on the surface, no icons",
+                  "source": "common-findings"
+                },
+                {
+                  "type": "media",
+                  "variant": "column-width photograph, credit in small quiet type"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "where-keywords-go"
+                },
+                {
+                  "type": "prose",
+                  "source": "first-edit-examples"
+                }
+              ]
+            },
+            {
+              "type": "aside",
+              "span": 5,
+              "children": [
+                {
+                  "type": "prose",
+                  "variant": "a quiet surface block linking to pricing",
+                  "source": "paid-rewrite",
+                  "emphasis": "quiet"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "limitations"
+        },
+        {
+          "type": "faq",
+          "variant": "question in body-bold, answer in reading text, no boxes"
+        },
+        {
+          "type": "actions",
+          "variant": "one filled ink button saying Score my profile, anchored to t",
+          "source": "closing"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "profile-scorer",
+    "title": "LinkedIn Profile Scorer",
+    "jtbd": "Scores a pasted English LinkedIn profile (headline, summary, experience, skills) against a pasted job description out of 100, lists the job-title, skill and qualification keywords present in the job but missing from the profile, and gives o",
+    "inputs": [
+      {
+        "id": "profile",
+        "kind": "text",
+        "label": "Your LinkedIn profile (headline, summary, experience, skills)",
+        "placeholder": "Paste your headline, About, experience and skills",
+        "required": true
+      },
+      {
+        "id": "job",
+        "kind": "text",
+        "label": "Job description",
+        "placeholder": "Paste the full posting of the job you want",
+        "required": true
+      }
+    ],
+    "output": {
+      "label": "Score out of 100, missing keywords by kind, one first edit per section",
+      "description": "Method, so the engineer and QA compute the same numbers: keywords are read from the posting by a built-in English lexicon of job titles, skills and certifications plus degree and certification pattern"
+    },
+    "acceptance": [
+      {
+        "id": "supply-chain-baseline",
+        "given": {
+          "profile": "Operations Manager\n\nOperations manager who renegotiated vendor contracts.\n\nManaged vendor contracts for 12 suppliers. Led process improvement.\n\nVendor management, Process improvement",
+          "job": "Senior Operations Manager\nWe need a Senior Operations Manager with supply chain experience. You will own vendor management, run budget forecasting and lead process improvement. Lean Six Sigma certification is required."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "33 out of 100"
+          },
+          {
+            "kind": "contains",
+            "value": "Lean Six Sigma"
+          },
+          {
+            "kind": "contains",
+            "value": "Senior Operations Manager"
+          },
+          {
+            "kind": "contains",
+            "value": "budget forecasting"
+          },
+          {
+            "kind": "not-contains",
+            "value": "PMP"
+          }
+        ]
+      },
+      {
+        "id": "one-keyword-only",
+        "given": {
+          "profile": "Operations Manager\n\nExperienced professional with a strong track record.\n\nResponsible for vendor contracts.\n\nVendor management",
+          "job": "Senior Operations Manager\nWe need a Senior Operations Manager with supply chain experience. You will own vendor management, run budget forecasting and lead process improvement. Lean Six Sigma certification is required."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "17 out of 100"
+          },
+          {
+            "kind": "contains",
+            "value": "First edit: Headline"
+          }
+        ]
+      },
+      {
+        "id": "full-match",
+        "given": {
+          "profile": "Senior Operations Manager | Supply chain, Vendor management\n\nSupply chain lead with Lean Six Sigma and budget forecasting experience.\n\nRan budget forecasting. Vendor management for 12 suppliers. Process improvement.\n\nVendor management, Process improvement, Supply chain, Budget forecasting, Lean Six Sigma",
+          "job": "Senior Operations Manager\nWe need a Senior Operations Manager with supply chain experience. You will own vendor management, run budget forecasting and lead process improvement. Lean Six Sigma certification is required."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "100 out of 100"
+          }
+        ]
+      },
+      {
+        "id": "nothing-matches",
+        "given": {
+          "profile": "Experienced professional with a strong track record.\n\nResponsible for paperwork.\n\nNegotiation",
+          "job": "Senior Operations Manager\nWe need a Senior Operations Manager with supply chain experience. You will own vendor management, run budget forecasting and lead process improvement. Lean Six Sigma certification is required."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "0 out of 100"
+          },
+          {
+            "kind": "contains",
+            "value": "First edit: Headline"
+          }
+        ]
+      },
+      {
+        "id": "no-keywords-in-posting",
+        "given": {
+          "profile": "Operations Manager\n\nOperations manager who renegotiated vendor contracts.",
+          "job": "Contact us at careers@acme.com to learn about our award-winning culture."
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "No job keywords found"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "The check is free, needs no sign-in, and runs in your browser, so your text is never uploaded."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":["text-transform"],"toolPromises":["Scores a pasted English LinkedIn profile (headline, summary, experience, skills) against a pasted job description out of 100, lists the job-title, skill and qualification keywords present in the job but missing from the profile, and gives one first edit per section."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "178f395673791f14d85dd36761b34afda4364456cd6c7e464d376b2f9603db2f",
+  "assetPlan": [
+  {
+    "path": "/images/marked-resume.png",
+    "subject": "a printed resume with lines marked by a highlighter pen",
+    "purpose": "",
+    "alt": "A hand runs a highlighter across lines of a printed resume",
+    "source": "https://images.pexels.com/photos/6958526/pexels-photo-6958526.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+    "sourcePage": "https://www.pexels.com/photo/person-using-a-blue-highlighter-pen-6958526/",
+    "license": "pexels-license",
+    "attribution": "kaboompics via Pexels",
+    "kind": "decorative",
+    "role": "section-media",
+    "route": "/",
+    "sectionId": "common-findings",
+    "recordKey": null,
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null,
+    "treatment": "column-width in the right-hand column under the three findings, 14px corners, credit in small olive type; a lime tint sits over it at low opacity so it reads as",
+    "caption": "Marking the words a posting asks for is the whole job; the tool does the marking for you."
+  },
+  {
+    "path": "/images/entities/example-senior-ops-manager.svg",
+    "subject": "Senior Operations Manager",
+    "purpose": "",
+    "alt": "Senior Operations Manager",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "example-senior-ops-manager",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/example-supply-chain.svg",
+    "subject": "Supply chain",
+    "purpose": "",
+    "alt": "Supply chain",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "example-supply-chain",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/example-vendor-management.svg",
+    "subject": "Vendor management",
+    "purpose": "",
+    "alt": "Vendor management",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "example-vendor-management",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/example-lean-six-sigma.svg",
+    "subject": "Lean Six Sigma",
+    "purpose": "",
+    "alt": "Lean Six Sigma",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "example-lean-six-sigma",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/example-budget-forecasting.svg",
+    "subject": "Budget forecasting",
+    "purpose": "",
+    "alt": "Budget forecasting",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "example-budget-forecasting",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/example-process-improvement.svg",
+    "subject": "Process improvement",
+    "purpose": "",
+    "alt": "Process improvement",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "example-process-improvement",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/profile-score-and-missing-keywords.svg",
+    "subject": "Profile score and missing keywords",
+    "purpose": "",
+    "alt": "Profile score and missing keywords",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Profile score and missing keywords",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cloud-rewrites.svg",
+    "subject": "Cloud rewrites",
+    "purpose": "",
+    "alt": "Cloud rewrites",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Cloud rewrites",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/unused-rewrites.svg",
+    "subject": "Unused rewrites",
+    "purpose": "",
+    "alt": "Unused rewrites",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Unused rewrites",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/renews.svg",
+    "subject": "Renews",
+    "purpose": "",
+    "alt": "Renews",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Renews",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/sign-in-needed.svg",
+    "subject": "Sign-in needed",
+    "purpose": "",
+    "alt": "Sign-in needed",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Sign-in needed",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/where-your-text-is-processed.svg",
+    "subject": "Where your text is processed",
+    "purpose": "",
+    "alt": "Where your text is processed",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Where your text is processed",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cookie-sign-in.svg",
+    "subject": "Sign-in cookie",
+    "purpose": "",
+    "alt": "Sign-in cookie",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cookie-sign-in",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/cookie-checkout.svg",
+    "subject": "Checkout cookie",
+    "purpose": "",
+    "alt": "Checkout cookie",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "cookie-checkout",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#d4e642;--surface:#f6f8ea;--text:#13251c;--accent:#123b2b;--on-accent:#f6f8ea;--secondary:#3f4d18;--line:#123b2b;--radius:14px}html{background:var(--background)}body{color:var(--text)}h1,h2,h3{text-wrap:balance}p,li{text-wrap:pretty}.ss-primary,.ss-secondary,textarea,input,select,summary,a{transition:background-color .15s,color .15s,border-color .15s,box-shadow .15s}.ss-primary{background:var(--accent);color:var(--on-accent);border:2px solid var(--accent)}.ss-primary:hover{background:#1f5a45;box-shadow:inset 0 0 0 1px var(--on-accent)}.ss-primary:active{background:#0b2a1e}.ss-primary:disabled,.ss-primary[aria-disabled]{opacity:.55;cursor:not-allowed}.ss-secondary{background:transparent;color:var(--accent);text-decoration:underline}.ss-secondary:hover{background:#cfe08a;color:#123b2b}.ss-secondary:active{background:#a9c23a;color:#0b2a1e}.ss-secondary:disabled{color:#5f6d3a;background:transparent;cursor:not-allowed}textarea,input{background:var(--surface);color:var(--text);border:1.5px solid #123b2b}textarea:hover,input:hover{border-color:#2a7a5c;border-width:2px}textarea[aria-invalid],input[aria-invalid]{border:2px solid #9b1c1c}.field-error{color:#7a1414;font-weight:600}select{appearance:none;background-color:var(--surface);border:1.5px solid #123b2b}input[type=range]{accent-color:#123b2b}.ss-primary:focus-visible,.ss-secondary:focus-visible,textarea:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid #123b2b;outline-offset:2px}.chip{border-radius:999px;border:2px solid #123b2b}.chip-missing{background-color:transparent;color:#123b2b}.chip-missing:hover{background-color:#cfe08a}.chip-matched{background-color:#123b2b;color:#f6f8ea}html[data-state=\"result\"] [data-tool-output]>*{animation:arrive .2s ease-out both}@keyframes arrive{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}html[data-state=\"working\"] [data-tool-output] [data-progress]{animation:none}@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "profile-scorer"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400;700&display=swap"],
+  "ogImage": "/images/marked-resume.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Optimizer",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      }
+    ]
+  },
+  {
+    "title": "Support",
+    "links": [
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      },
+      {
+        "label": "Refund and Cancellation",
+        "href": "/refund/"
+      }
+    ]
+  },
+  {
+    "title": "Legal",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      }
+    ]
+  }
+],
+  "footerNote": "Linkedin Optimizer is an independent site run by one person and is not affiliated with LinkedIn. The score is a keyword match for one job, not a grade of your career or a promise of interviews."
+}
